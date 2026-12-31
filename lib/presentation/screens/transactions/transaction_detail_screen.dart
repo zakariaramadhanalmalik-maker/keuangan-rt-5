@@ -218,8 +218,8 @@ class _TransactionDetailScreenState
                         ),
                       ),
                     );
-                    if (updated == true && mounted) {
-                      Navigator.of(context).pop();
+                  if (updated == true && context.mounted) {
+                    Navigator.of(context).pop();
                     }
                   },
                   icon: const Icon(Icons.edit_note_rounded),
