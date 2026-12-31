@@ -1,6 +1,5 @@
 import 'dart:io';
 
-
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -208,6 +207,9 @@ class _BackupSnapshotScreenState extends ConsumerState<BackupSnapshotScreen> {
     final PlatformFile pf = picked.files.first;
     final Uint8List? bytes =
         pf.bytes ?? (pf.path != null ? await File(pf.path!).readAsBytes() : null);
+    if (!mounted) {
+      return;
+    }
     if (bytes == null) {
       showAppSnackBar(context, 'Gagal membaca file cadangan.', isError: true);
       return;
@@ -311,6 +313,9 @@ class _BackupSnapshotScreenState extends ConsumerState<BackupSnapshotScreen> {
     final PlatformFile pf = picked.files.first;
     final Uint8List? bytes =
         pf.bytes ?? (pf.path != null ? await File(pf.path!).readAsBytes() : null);
+    if (!mounted) {
+      return;
+    }
     if (bytes == null) {
       showAppSnackBar(context, 'Gagal membaca file snapshot.', isError: true);
       return;
@@ -570,7 +575,7 @@ class _BackupSnapshotScreenState extends ConsumerState<BackupSnapshotScreen> {
                                   ),
                                 ),
                                 subtitle: Text(
-                                  'Saldo: ${CurrencyFormatter.formatRupiah(r.balanceIdr)} • ${DateWibFormatter.formatDisplayDateTimeWib(r.importedAtMs)}',
+                                  'Saldo: ${CurrencyFormatter.formatRupiah(r.balanceIdr)} â€¢ ${DateWibFormatter.formatDisplayDateTimeWib(r.importedAtMs)}',
                                   style: const TextStyle(fontSize: 12),
                                 ),
                               ),
