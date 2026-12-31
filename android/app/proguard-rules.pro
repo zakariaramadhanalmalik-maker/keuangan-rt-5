@@ -17,6 +17,9 @@
 -keep class io.flutter.** { *; }
 -keep class io.flutter.plugins.** { *; }
 
+# Abaikan referensi opsional Play Core deferred components (APK standalone, bukan Play Bundle)
+-dontwarn com.google.android.play.core.**
+
 # Hapus log debug/verbose pada build rilis
 -assumenosideeffects class android.util.Log {
     public static boolean isLoggable(java.lang.String, int);
