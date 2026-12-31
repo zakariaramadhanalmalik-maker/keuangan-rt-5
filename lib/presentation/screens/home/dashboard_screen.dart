@@ -241,16 +241,16 @@ class DashboardScreen extends ConsumerWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: <Widget>[
-                          Row(
-                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            children: <Widget>[
-                              const Text(
-                                'RIWAYAT TRANSAKSI',
-                                style: DesignTokens.sectionLabel,
-                              ),
-                              const StatusBadge(label: 'Terbaru'),
-                            ],
-                          ),
+                        const Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: <Widget>[
+                            Text(
+                              'RIWAYAT TRANSAKSI',
+                              style: DesignTokens.sectionLabel,
+                            ),
+                            StatusBadge(label: 'Terbaru'),
+                          ],
+                        ),
                           const SizedBox(height: 8),
                           recentAsync.when(
                             loading: () => const Padding(
