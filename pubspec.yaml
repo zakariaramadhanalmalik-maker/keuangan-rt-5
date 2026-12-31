@@ -1,0 +1,39 @@
+name: keuangan_rt_005_rw_006
+description: Aplikasi pencatatan keuangan kas RT. 005 RW. 006 Dukuh Tendoksari, Desa Tahunan (offline-first, terenkripsi SQLCipher).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: '>=3.24.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  sqflite_sqlcipher: ^3.4.1
+  sqflite_common: ^2.5.4+6
+  flutter_secure_storage: ^10.0.0
+  local_auth: ^2.3.0
+  local_auth_android: ^1.0.46
+  cryptography: ^2.7.0
+  intl: ^0.19.0
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  uuid: ^4.5.1
+  pdf: ^3.11.3
+  csv: ^6.0.0
+  excel: ^4.0.6
+  share_plus: ^10.1.4
+  file_picker: ^8.3.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: ^2.3.4+4
+
+flutter:
+  uses-material-design: true
