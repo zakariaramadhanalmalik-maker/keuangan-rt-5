@@ -16,9 +16,9 @@ if (hasReleaseKeystore) {
 
 android {
     namespace = "id.rt005rw006.keuangan"
-    compileSdk = 35
-    ndkVersion = flutter.ndkVersion
-
+    compileSdk = 36
+    ndkVersion = "27.0.12077973"
+    
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
